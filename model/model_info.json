@@ -1,0 +1,31 @@
+{
+  "model": "Random Forest (tuned)",
+  "parameters": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "min_samples_leaf": 20,
+    "max_features": 0.5,
+    "class_weight": "balanced"
+  },
+  "features": [
+    "season",
+    "carrier",
+    "origin",
+    "dest",
+    "month",
+    "day_of_week_num",
+    "dep_hour",
+    "is_weekend",
+    "distance"
+  ],
+  "train_rows": 261876,
+  "test_rows": 65470,
+  "test_metrics": {
+    "accuracy": 0.6781,
+    "precision": 0.3905,
+    "recall": 0.6374,
+    "f1": 0.4843
+  },
+  "base_delay_rate": 0.2371,
+  "data": "BTS on-time data, flights from JFK, LGA and EWR, 2013"
+}
