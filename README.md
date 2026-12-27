@@ -6,6 +6,10 @@ Submitted by: Hamis Iqbal (F20242661206), Hafiz Muhammad Uneeb Qaiser (F20242661
 A Streamlit web app that predicts whether a flight departing New York (JFK, LGA, EWR) will
 arrive more than 15 minutes late, using the tuned Random Forest model selected in Deliverable 2.
 
+GitHub repository: https://github.com/HamisIqbal/flight-delay-prediction
+
+Live app: _add your Streamlit URL here_
+
 ## Files
 
 | File / folder | Purpose |
@@ -18,6 +22,10 @@ arrive more than 15 minutes late, using the tuned Random Forest model selected i
 | data/flights_cleaned.csv | Cleaned dataset from Deliverable 1 (only needed for retraining) |
 | requirements.txt | Python packages |
 | .streamlit/config.toml | App theme and settings |
+
+## Python version
+
+Tested locally with Python 3.14 (3.14.6, Windows 11) and the package versions in requirements.txt.
 
 ## Run locally
 
@@ -39,7 +47,7 @@ python train_final_model.py
 1. Push this folder to a public GitHub repository.
 2. Sign in at https://share.streamlit.io with GitHub and click **Create app**.
 3. Select the repository, branch `main`, and main file `app.py`.
-4. Under **Advanced settings**, choose Python 3.13.
+4. Under **Advanced settings**, choose Python 3.14.
 5. Click **Deploy**. The app gets a public URL like `https://<name>.streamlit.app`.
 
 ## App features
